@@ -1,0 +1,5 @@
+openai
+faiss-cpu>=2.2.2
+sentence-transformers
+numpy
+gradio=6.9.0

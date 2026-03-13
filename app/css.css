@@ -1,0 +1,57 @@
+
+/* 1. 恢复背景色 */
+.gradio-container {
+    background-color: #95b3e0 !important;
+    background-image: radial-gradient(#d1d5db 1px, transparent 1px) !important;
+    background-size: 20px 20px !important;
+    min-height: 100vh !important;
+}
+
+/* 2. 统一卡片样式 */
+.card, .control-card {
+    background: white !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+    padding: 16px !important;
+    margin-bottom: 16px !important;
+}
+
+.header-card {
+    background: rgba(255, 255, 255, 0.9); /* 半透明白色 */
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    text-align: center;
+}
+
+/* 3. 解决按钮对齐 */
+.control-row {
+    align-items: center !important; 
+    gap: 12px !important;
+}
+
+/* 4. 发送按钮垂直居中 */
+.chat-input-row {
+    align-items: center !important; 
+    gap: 10px !important;
+}
+
+/* 5. 按钮美化 */
+button.gradio-button {
+    height: 42px !important; 
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+}
+
+button.gradio-button-primary {
+    background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+.refresh-btn {
+    min-width: 80px !important;
+}
